@@ -219,4 +219,4 @@ The model is not a certified medical diagnostic system and must not be used as a
 
 **shrugal**
 
-GitHub: https://github.com/YOUR-USERNAME# chest-xray-pneumonia-detection
+GitHub: https://github.com/shrugal10# chest-xray-pneumonia-detection
