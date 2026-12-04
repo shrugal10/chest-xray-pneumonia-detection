@@ -217,6 +217,6 @@ The model is not a certified medical diagnostic system and must not be used as a
 
 ## Author
 
-**Akshay Kumar**
+**shrugal**
 
 GitHub: https://github.com/YOUR-USERNAME# chest-xray-pneumonia-detection
